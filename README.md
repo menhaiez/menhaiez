@@ -1,6 +1,6 @@
 # Vadim Yunevich
 
-Lead 3D Artist & Design Engineer at Yuger Team, Minsk. I take physical products from concept to tooling: 3D model, master model, silicone mold, production batch.
+Lead 3D Artist & Design Engineer at YudzherTim, Minsk. I take physical products from concept to tooling: 3D model, master model, silicone mold, production batch.
 
 **Stack:** Blender · ZBrush · Substance Painter · Unreal Engine 5 · Python (bpy) · FDM/SLA · 3-axis CNC
 
