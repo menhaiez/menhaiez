@@ -6,7 +6,7 @@ Lead 3D Artist & Design Engineer at Yuger Team, Minsk. I take physical products 
 
 **Now:** building [Brekhilda](https://github.com/menhaiez/brekhilda), a modular Blender add-on for 3D printing, CNC relief milling, mold making and laser engraving. It started as a heightfield tool for 3-axis CNC and grew into a toolkit for preparing models, with customizable N-panel and Q menu. GPL-3.0.
 
-**Also:** author of the studio's internal Production Design Document: naming, scene standards, tooling, QA checklists.
+**Also:** [Homyak](https://github.com/menhaiez/dsh-homyak), a tiny DeepSeek account-balance chip for DeepSeek Harness. Author of the studio's internal Production Design Document: naming, scene standards, tooling, QA checklists.
 
 [ArtStation](https://www.artstation.com/menhaiz) · [Behance](https://www.behance.net/Menhaiz) · [LinkedIn](https://www.linkedin.com/in/menhaiz/)
 
